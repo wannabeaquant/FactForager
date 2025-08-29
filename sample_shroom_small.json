@@ -1,0 +1,10 @@
+[
+  {
+    "src": "This is the source sentence.",
+    "tgt": "This is the target/reference sentence.",
+    "hyp": "This is the model hypothesis.",
+    "label": "Not Hallucination",
+    "p(Hallucination)": 0.0,
+    "ref": "either"
+  }
+]
