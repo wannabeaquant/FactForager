@@ -1,0 +1,8 @@
+{
+  "max_length": 64,
+  "batch_size": 1,
+  "device": "cpu",
+  "augmentations": {
+    "swap_src_tgt": false
+  }
+}
